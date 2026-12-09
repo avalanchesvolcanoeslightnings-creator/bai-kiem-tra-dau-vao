@@ -4,6 +4,9 @@ n=int(input())
 def f(n):
   k = n - n%2
   return k * (k+2) // 4
+assert f(5) == 6
+assert f(6) == 12
+assert f(9) == 20
 print(f(n))
 # O(1)
 # 5 -> 6
