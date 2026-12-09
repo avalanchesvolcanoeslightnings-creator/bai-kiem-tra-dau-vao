@@ -9,6 +9,9 @@ def f(arr):
         max_freq = max(counts.values())
         best_num = min(num for num, freq in counts.items() if freq == max_freq)
         return best_num, max_freq
+assert f([5, 4, 5]) == (5, 2)
+assert f([1, 1, 2, 3, 4, 5, 5]) == (1, 2)
+assert f([1, 1, 2, 3, 3, 3, 4]) == (3, 3)
 x, y = f(arr)
 print(x,y)
 # O(n)
