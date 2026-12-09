@@ -1,4 +1,4 @@
-cnt = 0;
+cnt = 0
 n = int(input())
 for i in range(1 << n):
     if (i & (i >> 1)) == 0:
