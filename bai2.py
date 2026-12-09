@@ -1,13 +1,15 @@
 from collections import Counter
 # co the sort, roi xet phan tu nho nhat, nhung co cach khac dung counter
 arr = list(map(int, input().split()))
-if not arr:
-    print()
-else:
-    counts = Counter(arr)
-    max_freq = max(counts.values())
-    best_num = min(num for num, freq in counts.items() if freq == max_freq)
-    print(best_num, max_freq)
+def f(arr):
+    if not arr:
+        print()
+    else:
+        counts = Counter(arr)
+        max_freq = max(counts.values())
+        best_num = min(num for num, freq in counts.items() if freq == max_freq)
+        print(best_num, max_freq)
+print(f(arr))
 # O(n)
 # 5 4 5 -> 5 2
 # 1 1 2 3 4 5 5 -> 1 2
