@@ -8,8 +8,9 @@ def f(arr):
         counts = Counter(arr)
         max_freq = max(counts.values())
         best_num = min(num for num, freq in counts.items() if freq == max_freq)
-        print(best_num, max_freq)
-print(f(arr))
+        return best_num, max_freq
+x, y = f(arr)
+print(x,y)
 # O(n)
 # 5 4 5 -> 5 2
 # 1 1 2 3 4 5 5 -> 1 2
