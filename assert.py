@@ -54,6 +54,7 @@ def so_chan(n):
         if (x % 2 == 0):
             listn += [x]
     return listn
+assert so_chan(1) == []
 assert so_chan(5) == [2, 4]
 assert so_chan(6) == [2, 4, 6]
 assert so_chan(7) == [2, 4, 6]
