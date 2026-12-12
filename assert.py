@@ -1,4 +1,6 @@
 import math
+#assert 10 // 3 == 3.3
+#assert binh_phuong(3) == 9 vi 2*2 = 
 def la_so_nguyen_to(n):
     if n < 2:
         return False
@@ -48,3 +50,4 @@ assert so_chan(8) == [2, 4, 6, 8]
 assert so_chan(9) == [2, 4, 6, 8]
 #for x in a:
 #    print("assert f(" + str(x) + ")" + " == " + str(f(x)))
+print("Tất cả dòng đều đúng!")
