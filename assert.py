@@ -1,6 +1,6 @@
 import math
-#assert 10 // 3 == 3.3
-#assert binh_phuong(3) == 9 vi 2*2 = 
+#assert 10 // 3 == 3.
+#assert binh_phuong(3) == 9  vì 2×2 = 2+2 nên test với số 2 không bắt được lỗi
 def la_so_nguyen_to(n):
     if n < 2:
         return False
@@ -8,6 +8,8 @@ def la_so_nguyen_to(n):
         if n % i == 0:
             return False
     return True
+assert la_so_nguyen_to(1) == False
+assert la_so_nguyen_to(0) == False
 assert la_so_nguyen_to(2) == True
 assert la_so_nguyen_to(3) == True
 assert la_so_nguyen_to(4) == False
@@ -26,17 +28,26 @@ assert dem_nguyen_am("Lightnings") == 2
 def trung_binh(a):
     return sum(a) / len(a)
 a = [[1,2,2], [3,4], [9,12,20]]
-assert trung_binh([1, 2, 3]) == 2.0
-assert trung_binh([36, 67, 69]) == 57.333333333333336
+assert trung_binh([1, 2, 3]) == 2
+assert trung_binh([36, 37, 38]) == 37
 assert trung_binh([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]) == 9.5
 def do_dai(a):
     n = 0
     for x in a:
         n += x * x
     return math.sqrt(n)
-assert do_dai([1, 2, 2]) == 3.0
-assert do_dai([3, 4]) == 5.0
-assert do_dai([9, 12, 20]) == 25.0
+assert abs(do_dai([3, 4]) - 5) < 1e-9
+assert abs(do_dai([1,2,2]) - 3) < 1e-9
+assert abs(do_dai([9, 12, 20]) - 25) < 1e-9
+def lon_nhat(a):
+    m = 0
+    for x in a:
+        if x > m:
+            m = x
+    return m
+assert lon_nhat([1, 2, 33, 3]) == 33
+assert lon_nhat([3, 4]) == 4
+assert lon_nhat([5,6,7,8,10,12,15,14,11,13,16,12]) == 16
 def so_chan(n):
     listn =[]
     for x in range(1, n+1):
