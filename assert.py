@@ -24,7 +24,7 @@ def dem_nguyen_am(s):
 assert dem_nguyen_am("Avalanches") == 4
 assert dem_nguyen_am("Volcanoes") == 4
 assert dem_nguyen_am("Lightnings") == 2
-
+assert dem_nguyen_am("") == 0.
 def trung_binh(a):
     return sum(a) / len(a)
 a = [[1,2,2], [3,4], [9,12,20]]
@@ -55,6 +55,7 @@ def so_chan(n):
         if (x % 2 == 0):
             listn += [x]
     return listn
+assert so_chan(1) == []
 assert so_chan(5) == [2, 4]
 assert so_chan(6) == [2, 4, 6]
 assert so_chan(7) == [2, 4, 6]
