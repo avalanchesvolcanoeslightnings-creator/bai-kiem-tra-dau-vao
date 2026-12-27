@@ -14,3 +14,5 @@ assert dinh_parabol(1,2,3) == (-1, 2)
 assert dinh_parabol(-1,-2,-3) == (-1, -2)
 assert dinh_parabol(0,2,3) == "not parabol"
 assert dinh_parabol(1,0,0) == (0, 0)
+a,b,c = map(int, input().split())
+print(dinh_parabol(a,b,c))
